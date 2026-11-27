@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我的数字空间</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#about">关于我</a><a href="#interests">兴趣</a
+        ><a href="#works">作品</a>
+      </nav>
+      <img class="avatar" src="avatar.svg" alt="微笑的星星示例头像" />
+      <h1 id="name">小星的数字空间</h1>
+      <p id="bio">你好！我喜欢创造有趣的东西。</p>
+      <button id="theme">切换主题</button>
+    </header>
+    <main>
+      <section id="about">
+        <h2>关于我</h2>
+        <p>欢迎来到我的主页！</p>
+        <button id="toggle" aria-expanded="false" aria-controls="more">
+          展开介绍
+        </button>
+        <p id="more" hidden>我喜欢尝试新事物，也喜欢和朋友分享。</p>
+      </section>
+      <section id="interests">
+        <h2>我的兴趣</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>画画</h3>
+            <p>用颜色表达想法。</p>
+          </article>
+          <article class="card">
+            <h3>探索</h3>
+            <p>发现生活中的问题。</p>
+          </article>
+        </div>
+      </section>
+      <section id="works">
+        <h2>作品展示</h2>
+        <div class="cards">
+          <article class="card">
+            <img class="work-image" src="work.svg" alt="山与太阳的示例画" />
+            <h3>我的第一幅画</h3>
+            <p>这里可以介绍我的作品。</p>
+          </article>
+        </div>
+      </section>
+      <label for="visitor">访客昵称</label><input id="visitor" /><button
+        id="greet"
+      >
+        欢迎我
+      </button>
+      <p id="message" aria-live="polite"></p>
+      <section>
+        <h2>编辑名片</h2>
+        <form id="edit">
+          <label for="newname">昵称</label
+          ><input id="newname" required maxlength="30" /><label for="newbio"
+            >简介</label
+          ><textarea id="newbio" required maxlength="200"></textarea
+          ><button>更新页面</button>
+        </form>
+        <p>本次修改只在当前页面有效，刷新后恢复。</p>
+      </section>
+    </main>
+    <footer>我的数字空间 · 示例内容</footer>
+  </body>
+</html>

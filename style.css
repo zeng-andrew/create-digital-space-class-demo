@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f7ff;
+  color: #25304a;
+  line-height: 1.6;
+}
+header,
+main,
+footer {
+  max-width: 960px;
+  margin: auto;
+  padding: 24px;
+}
+header {
+  background: #e1eaff;
+  border-radius: 0 0 24px 24px;
+}
+a {
+  color: #344cab;
+  margin-right: 16px;
+}
+.avatar {
+  font-size: 64px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+button {
+  background: #526bd2;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+}
+input,
+textarea {
+  display: block;
+  max-width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+body.dark {
+  background: #172039;
+  color: #f5f6ff;
+}
+body.dark .card,
+body.dark header {
+  background: #303d60;
+}
+@media (max-width: 600px) {
+  header,
+  main,
+  footer {
+    padding: 16px;
+  }
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+}
+.work-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
